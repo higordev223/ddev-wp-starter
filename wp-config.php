@@ -14,14 +14,14 @@ define( 'DB_CHARSET', 'utf8' );
 define( 'DB_COLLATE', '' );
 
 /** Authentication Unique Keys and Salts. */
-define( 'AUTH_KEY', 'tKJOrWEYTHBCEiGlJQDzQOYbluTnhjduHppNoxqrcHXYkzuPKnlpoRJvjhexFVXz' );
-define( 'SECURE_AUTH_KEY', 'rUTVdhGobTglOLmEVsHFthiKGqitfujrpQzAMlbFrVvESUFvnlQoNRtyzmroMSUO' );
-define( 'LOGGED_IN_KEY', 'vExsyshFPaSIjtnHprfFypLsJiqpJxgMqCrBZeqcPoCNjkHmdfEZOBuQSGsiBich' );
-define( 'NONCE_KEY', 'jZCrBkEvkJdOijrdsiPaYljrHwcFKnYPbXLBzkcvnzUIatlbnyJWkdkwfBreJeXD' );
-define( 'AUTH_SALT', 'dLjokvPUcrFSGSrCNrmcHfzcbckIwQKLYfMTWBRRIGNJdEhiuTsWDwzTboWscbZj' );
-define( 'SECURE_AUTH_SALT', 'FsEQDiOXjdugCAUzuExFfiysSmAUkbrLKlBHDbBPNIMqdnGNaKsBurQNZhVkHqan' );
-define( 'LOGGED_IN_SALT', 'ckdwuTxMQshnjEbPViioZgEByTHkXulkKzTEpubbWNTkIgYlcfzeZFauplpiVZGm' );
-define( 'NONCE_SALT', 'LxRkGLPwCqnMbBuwYiDijzOJJtAJShNKMjoJRibXRzVaZhTUWFRgnheHZPjfaLIz' );
+define( 'AUTH_KEY', 'EgAyAcgcnBlqRBwKuUflHbCsHxbRBBOKmPauogzwWoqkyNEthKMReLzKGnvtEqkx' );
+define( 'SECURE_AUTH_KEY', 'qLqWpLnfaaBjcfkMRFAMgZtuAchSewYaXLiMscpwzukgyTQZuPLtskbQgSzVYjaD' );
+define( 'LOGGED_IN_KEY', 'fwTumrPOcRYvzeqbXdqCSHamFtLLzBhawIxVZdQZOXkMjNrtocTruxcVDTFkiniS' );
+define( 'NONCE_KEY', 'sxEDMMSLljvhkcBiKPqnuOZVMQSDhpwXccviszEeLhQHkKXFSLxTFyoYSEZWfUWh' );
+define( 'AUTH_SALT', 'JqYlZSGGlCiqyaeDJuxOsKzrNGMGMYiXeGeUtetNLezHbDBDtlxWucaFtMdMnkGS' );
+define( 'SECURE_AUTH_SALT', 'BmqjvZLtKnmEnOjRewqSEfKoSIgbeTSJjTFJiNVIjFroxgGqOtLkfWxVXiCJESCF' );
+define( 'LOGGED_IN_SALT', 'XiVdvWzJwQSVMrELFodFcFvHmzaQvJcncitgTUjOSZnTJcQmWXgySSnXFXLWHUnj' );
+define( 'NONCE_SALT', 'nqwoippucJADxyJDIXkOQHnjuStuclfHdMDUrgDznqHbFqEzYHIQJJQxSolhwQSF' );
 
 /* Add any custom values between this line and the "stop editing" line. */
 
